@@ -12,7 +12,13 @@ The Google Play dependency is installed with `npm` on the first run. If that fai
 
 ## Install
 
-For local use, start Claude Code with the plugin folder:
+In Claude Code, install it from this repository:
+
+```
+/plugin install app-council --marketplace SubhaniKamran/app-council
+```
+
+To try a local copy without installing, start Claude Code with the plugin folder:
 
 ```
 claude --plugin-dir <path to app-council>
