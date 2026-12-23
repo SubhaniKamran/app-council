@@ -1,0 +1,14 @@
+{
+  "name": "app-council-local",
+  "description": "Local marketplace for app-council, a plugin whose agents research an app idea's competitors and write decision documents.",
+  "owner": {
+    "name": "Kamran Subhani"
+  },
+  "plugins": [
+    {
+      "name": "app-council",
+      "source": "./",
+      "description": "Agents research your app idea's competitors, debate the findings, and write SWOT, strategy, improvement, feature and UI documents."
+    }
+  ]
+}

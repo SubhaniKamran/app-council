@@ -1,0 +1,21 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "trackId": 1110145109,
+      "trackName": "Notes",
+      "sellerName": "Apple Inc.",
+      "averageUserRating": 4.83763,
+      "userRatingCount": 687213,
+      "trackViewUrl": "https://apps.apple.com/us/app/notes/id1110145109?uo=4"
+    },
+    {
+      "trackId": 725368535,
+      "trackName": "Notepad: Easy Notes & Memos",
+      "sellerName": "1381802 Ontario Inc.",
+      "averageUserRating": 4.82644,
+      "userRatingCount": 29460,
+      "trackViewUrl": "https://apps.apple.com/us/app/notepad-easy-notes-memos/id725368535?uo=4"
+    }
+  ]
+}
