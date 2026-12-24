@@ -1,0 +1,9 @@
+{
+  "name": "app-council",
+  "version": "0.1.0",
+  "description": "Agents research your app idea's competitors, debate the findings, and write SWOT, strategy, improvement, feature and UI documents.",
+  "license": "MIT",
+  "author": {
+    "name": "Kamran Subhani"
+  }
+}

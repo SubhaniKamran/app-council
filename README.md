@@ -24,6 +24,15 @@ To try a local copy without installing, start Claude Code with the plugin folder
 claude --plugin-dir <path to app-council>
 ```
 
+## Two editions
+
+This repository holds two editions of the plugin:
+
+- **Full edition** (this folder). It fetches review samples with a Node script and checks quotes against the raw data. Install it with the line above.
+- **Directory edition** (`directory-edition/`). It runs no programs, as the official plugin directory requires of publishers that are not Verified organizations. Agents read reviews through the page reader, so samples are smaller and quotes that could not be confirmed are marked `(unverified quote)`.
+
+A change to the agents or the command has to be made in both.
+
 ## Usage
 
 ```
