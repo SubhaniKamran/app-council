@@ -51,9 +51,9 @@ Reviewer names are not stored.
 
 ## Limits
 
-- Reviews are read through a page reader that often summarises or rewords. A quote is treated as word for word only when the same wording was seen twice; every other quote is marked `(unverified quote)`.
-- App Store reviews come from Apple's public feed: up to about 200 per app and country, the most recent and the most helpful. The feed is intermittently empty; when it gives nothing, the run records a gap and falls back to web pages.
-- Google Play shows only a few reviews on an app's page, so Google Play evidence is thin, and it is not specific to any country.
+- Reviews are read through a page reader that returns only short excerpts (about 120 characters per passage) and can reword. No review is read in full, so mention counts are lower bounds. A quote is treated as word for word only when a second read of the page returned the same wording; every other quote is marked `(unverified quote)`.
+- App Store reviews come from Apple's public feed: up to about 200 per app and country, the most recent and the most helpful. The feed is often empty on the first try; pages are tried up to three times, and when the feed gives nothing the run records a gap and falls back to the few reviews featured on the app's store page.
+- Google Play pages usually cannot be read by the page reader, so expect no Google Play reviews.
 - Mention counts in the documents are counts within the reviews that were read, not shares of all users.
 - Reddit pages usually cannot be opened by the agents, so forum evidence can be thin.
 - The documents are only as good as the evidence. The SWOT lists the gaps in that evidence, and the final report repeats them.

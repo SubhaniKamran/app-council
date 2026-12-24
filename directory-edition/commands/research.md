@@ -34,7 +34,7 @@ Dispatch `app-council:competitor-scout` with the run folder, the location of `br
 Show the user the table and its gaps, then stop and wait. Point out any row marked "Substitute:" and any competitor missing from the country's App Store. The user may keep, remove or add competitors, five at most. If they approve without choosing, the confirmed list is the first five rows. If they add one, make its slug from its name by the rule in phase 2 and look up its ids, marking an id `-` if that store has no match:
 
 - App Store: open `https://itunes.apple.com/search?term=<url-encoded name>&country=<code>&entity=software&limit=5` with WebFetch; the id is the `trackId` of the hit whose name and developer plainly match.
-- Google Play: web search for the name plus `site:play.google.com/store/apps`; the id is the package name after `id=` in the address of the matching app.
+- Google Play: web search for the name plus "Google Play"; the id is the package name after `id=` in the address of the matching app. Google Play pages usually cannot be opened, so an id seen only in a search result is noted as unconfirmed under `## Evidence gaps`.
 
 Slugs in the table must be unique, because each one names a findings file. If the rule leaves nothing of the name, slug the developer name instead, or the app id if that gives nothing better. If two rows would share a slug, append `-2`, `-3`.
 
@@ -82,7 +82,7 @@ Rules for finding the contested points:
 - Challenges that dispute only wording or priority may be grouped into one entry.
 - A conflict between two debaters' positions gets an entry even if nobody formally challenged it.
 
-Weigh evidence as you decide. Drop any claim that has no evidence ID (`[R-...]`, `[F-...]`, or `[S-...]` for a screenshot). The exception is a claim that evidence is absent: keep it when it names the files searched. Treat items marked `(web-only)`, `(snippet)` or `(unverified quote)` and anything listed under `## Evidence gaps` as weaker. Mention counts are counts within a sample of reviews, never shares of all users, so do not write them as percentages or as "most users". The kept sample is the most recent and most helpful reviews, not a balanced or complete one, so do not compare the count of a liked theme with the count of a disliked one to say which is more common. Only App Store reviews from the country speak for that country; weigh Google Play reviews and second-country reviews as evidence about the competitor, not about the country's users. If the evidence does not settle a point, say so in the decision and choose the cautious option.
+Weigh evidence as you decide. Drop any claim that has no evidence ID (`[R-...]`, `[F-...]`, or `[S-...]` for a screenshot). The exception is a claim that evidence is absent: keep it when it names the files searched. Treat items marked `(web-only)`, `(snippet)` or `(unverified quote)` and anything listed under `## Evidence gaps` as weaker. Mention counts are lower bounds made from excerpts of a sample of reviews, never shares of all users, so do not write them as percentages or as "most users". The kept sample is the most recent and most helpful reviews, not a balanced or complete one, so do not compare the count of a liked theme with the count of a disliked one to say which is more common. Only App Store reviews from the country speak for that country; weigh Google Play reviews and second-country reviews as evidence about the competitor, not about the country's users. If the evidence does not settle a point, say so in the decision and choose the cautious option.
 
 ## 8. Write
 

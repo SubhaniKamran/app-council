@@ -15,9 +15,9 @@ Your dispatch prompt gives you the run folder. Read `brief.md` there for the ide
 1. Search for the idea itself: the problem it solves, the words people use to ask for such an app, and complaints about existing ways of doing it. Look on Reddit, Hacker News, Product Hunt, Indie Hackers and any niche forum that fits the audience.
 2. Search again for each competitor by name, with words such as "review", "alternative", "problem" or "switched from".
 3. Search Hacker News through its public search address, which returns the text of comments. Open it with WebFetch:
-   `https://hn.algolia.com/api/v1/search?query=<url-encoded words>&tags=comment&hitsPerPage=20`
-   Ask the fetch tool to list each hit's fields exactly as given. Each hit has `comment_text`, `created_at`, `story_title` and `objectID`; the link is `https://news.ycombinator.com/item?id=<objectID>`. The text contains HTML tags and entities such as `<p>` and `&#x27;`; quote a passage that has none, or replace an entity with the character it stands for. Use `tags=story` to find threads by title. The fetch tool may still reword this text, so check these quotes in step 5 like any other.
-4. Open the other threads that look useful with WebFetch and read them. Ask the fetch tool to return the relevant posts word for word, not a summary. It usually summarises anyway, so treat its wording as unchecked until step 5.
+   `https://hn.algolia.com/api/v1/search?query=<url-encoded words>&tags=comment&hitsPerPage=10`
+   Use two or three words per search: the search needs every word to match, so longer queries return almost nothing. The fetch tool will not return a whole comment. Ask it, for each relevant hit, for `objectID`, `created_at`, `story_title` and one sentence of under 120 characters copied character for character. Each hit has `comment_text`, `created_at`, `story_title` and `objectID`; the link is `https://news.ycombinator.com/item?id=<objectID>`. The text contains HTML tags and entities such as `<p>` and `&#x27;`; quote a passage that has none, or replace an entity with the character it stands for. Use `tags=story` to find threads by title. The fetch tool may still reword this text, so check these quotes in step 5 like any other; opening the comment's `news.ycombinator.com` page counts as the second read.
+4. Open the other threads that look useful with WebFetch and read them. Ask the fetch tool for the relevant sentences, each under 120 characters and copied character for character, not a summary. It usually summarises anyway, so treat its wording as unchecked until step 5.
 5. Check each quote that came through WebFetch. It counts as word for word only if the same wording also appears in a search-result snippet for that page, or a second fetch of the page, asked only for the sentence around a few of the quote's words, returns the same wording. Otherwise mark the item `(unverified quote)`. Do not spend more than one extra fetch on a quote.
 6. Record each useful finding as an item (format below). Prefer threads with real discussion over one-line posts, and prefer recent ones, but keep older ones if they are the best evidence and say the date.
 
@@ -25,7 +25,9 @@ Your dispatch prompt gives you the run folder. Read `brief.md` there for the ide
 
 - Reddit pages often cannot be opened. When a page cannot be opened, you may use a search-result snippet as an item, with the result link, marked `(snippet)`. It is weaker evidence than a page you read.
 - A quote that came through a summarising page reader and that you could not check word for word (step 5) is marked `(unverified quote)`.
-- A review site such as Trustpilot is not a forum. Use it only when open discussion is thin, and start the claim with "Review site:".
+- A review or listing site such as Trustpilot or AlternativeTo is not a forum. Use it only when open discussion is thin, and start the claim with "Review site:".
+- A post by a product's own maker that drew no replies from anyone else is weak evidence. If you use one, start the claim with "Maker post:".
+- Web search often returns a written summary instead of result snippets. Use a `(snippet)` item only when you were shown the page's own words.
 
 ## Output
 
